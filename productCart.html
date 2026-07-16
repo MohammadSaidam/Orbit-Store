@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/all.css" />
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/productCart.css">
+        <title>Cart — Macbook Store</title>
+        <style>
+        
+        </style>
+    </head>
+    <body>
+        <header class="header-container">
+        <div class="page-logo">
+            <img src="images/orbit-logo-white-nodot.png" alt="Orbit logo" width="60" height="60">
+            <div class="header-text">
+                <h2>Orbit</h2>
+                <span>Mac Store</span>
+            </div>
+
+        </div>
+
+        <div class="userAuthButons">
+            
+            <a href="#" id="cart">
+                <i class="fas fa-shopping-cart"></i> 
+               
+            </a>
+             <div class="notification"><p class="qunitity">0</p></div>
+            <div class="user-info" id="welcome_User"></div>
+           
+            <button onclick="window.location.href='login.html'" class="loginBtn" id="btn1">Login</button>
+            <button onclick="window.location.href='register.html'" class="RegisterBtn" id="btn2">Register</button>
+            <button onclick="window.location.href='login.html'" class="logoutBtn" >Logout</button>
+             
+            <div class="productsInCarts">
+                <div></div>
+               <a href="productCart.html">view all products</a>
+            </div>
+
+        </div>
+    </header>
+       <section class="product-container">
+        <div class="product-parent">
+
+        </div>
+        </section>
+
+    <div class="stage">
+  <div class="page-eyebrow"><span class="ring"></span> Your cart</div>
+  <h1 class="page-title">Ready to check out?</h1>
+
+  <div class="cart-grid" id="cartGrid"></div>
+
+  <div class="total-row">
+    <span class="label">Total Price:</span>
+    <span class="value" id="totalPrice">$0.00</span>
+  </div>
+
+  <div class="section-head"><h2>Favorite Items</h2></div>
+  <div class="fav-grid" id="favGrid"></div>
+</div>
+
+        <script src="js/productsCart.js"></script>
+        <script src="js/favorites.js"></script>
+    </body>
+</html>

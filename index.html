@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <title>Macbook Store</title>
+
+    <link rel="stylesheet" href="css/all.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header-container">
+        <div class="page-logo">
+            <img src="images/orbit-logo-white-nodot.png" alt="Orbit logo" width="60" height="60">
+            <div class="header-text">
+                <h2>Orbit</h2>
+                <span>Mac Store</span>
+            </div>
+
+        </div>
+
+        <div class="userAuthButons">
+            
+            <a href="#" id="cart">
+                <i class="fas fa-shopping-cart"></i> 
+               
+            </a>
+             <div class="notification"><p class="qunitity">0</p></div>
+            <div class="user-info" id="welcome_User"></div>
+           
+            <button onclick="window.location.href='login.html'" class="loginBtn" id="btn1">Login</button>
+            <button onclick="window.location.href='register.html'" class="RegisterBtn" id="btn2">Register</button>
+            <button onclick="window.location.href='login.html'" class="logoutBtn" >Logout</button>
+             
+            <div class="productsInCarts">
+                <div></div>
+               <a href="productCart.html">view all products</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Home Section -->
+    <main class="home-container">
+        <div class="home-parent">
+            <div class="homecontent">
+                <span>New finishes just landed </span>
+                <h1>Every Mac, <br> <bdi> in Orbit.</bdi> </h1>
+                <p>Laptops, desktops and the accessories that complete them — <br> curated in one calm, considered place.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Search Section -->
+    <section class="search-input-container">
+        <div class="search-content">
+            <select name="" id="categorySelect">
+                <option value="All Categories">All Categories</option>
+                <option value="DESKTOPS">DESKTOPS</option>
+                <option value="LAPTOPS">LAPTOPS</option>
+                <option value="DISPLAYS">DISPLAYS</option>
+                <option value="ACCESSORIES">ACCESSORIES</option>
+                <option value="Audio">AUDIO</option>
+            </select>
+            <input id="searchInput" type="text" placeholder="Search by product name....">
+            <button id="searchButton" type="button">Search</button>
+        </div>
+
+
+    </section>
+
+
+    <section class="products-title-container">
+        <div class="products-title">
+            <h2>The Collections</h2>
+            <p>Free engraving on every laptop</p>
+        </div>
+    </section>
+
+    <!-- Products card section -->
+
+    <section class="product-container">
+        <div class="product-parent">
+             <!-- <div class="product-card">
+                  <a href="#" class="favorite"><i class="far fa-heart icon"></i></a>
+                <div class="card-image">
+                    <img src="images/macbook-pro.png" alt="">
+              
+
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>MacBook Pro 16″</p>
+                       <p>$2,499</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>LAPTOPS</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+                <div class="product-card">
+                     <a href="#" class="favorite"><i class="fas fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/macbook-air.png" alt="">
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>MacBook Air</p>
+                       <p>$1,099</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>LAPTOPS</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+                <div class="product-card">
+                     <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/imac.png" alt="">
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>iMac 24″</p>
+                       <p>$1,299</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>DESKTOPS</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+
+               <div class="product-card">
+                 <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/mac-mini.png" alt="">
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>Mac Mini</p>
+                       <p>$599</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>DESKTOPS</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+               <div class="product-card">
+                 <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/mac-studio.png" alt="">
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>Mac Studio</p>
+                       <p>$1,999</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>DESKTOPS</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+
+               <div class="product-card">
+                 <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/studio-display.png" alt="">
+                </div>
+              
+                        <div class="card-detailes">
+                    <div class="card-info">
+                       <p>Studio Display</p>
+                       <p>$1,599</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>DISPLAYS</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            
+               
+            </div>
+
+
+  <div class="product-card">
+     <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/magic-keyboard.png" alt="">
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>Magic Keyboard</p>
+                       <p>$99</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>ACCESSORIES</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+
+
+                 <div class="product-card">
+                     <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/magic-mouse.png" alt="">
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>Magic Mouse</p>
+                       <p>$79</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>ACCESSORIES</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+
+
+                <div class="product-card">
+                     <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+                <div class="card-image">
+                    <img src="images/airpods-pro.png" alt="">
+                </div>
+                <div class="card-detailes">
+                    <div class="card-info">
+                       <p>AirPods Pro</p>
+                       <p>$2,49</p>
+                    </div>
+                    
+                </div>
+                <div class="product-category">
+                    <p>AUDIO</p>
+                </div>
+                <div class="add-product-btn">
+               <button><i class="fas fa-shopping-cart"></i> &puncsp; Add To Cart</button>
+
+                </div>
+               
+            </div>
+
+
+ -->
+
+
+        </div>
+
+    </section>
+
+
+    <footer class="orbit-container">
+        <p>Orbit Mac Store — a concept storefront, redesigned for you.</p>
+
+       
+    </footer>
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

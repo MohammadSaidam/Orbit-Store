@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Responsive: tablet and mobile */
+@media (max-width: 1024px) {
+    .remember-user { padding-left: 8px; }
+}
+
+@media (max-width: 768px) {
+    .remember-user { padding: 10px 8px; gap: 8px; }
+    .remember-user p { font-size: 13px; }
+}
+
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    .remember-user { padding: 8px 10px; gap: 6px; }
+    .remember-user p { font-size: 12.5px; }
+}
+.remember-user{
+    width: 100%;
+    height: auto;
+    display: flex;
+    /* background-color: red; */
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0 5px 10px;
+}
+.remember-user input[type="checkbox"]{
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #5b8def;
+    
+}
+.remember-user p{
+    margin: 0;
+  font-family: 'Inter', sans-serif;  
+font-size: 13.5px;
+color: #6b6b70;
+}

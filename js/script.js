@@ -224,9 +224,33 @@ let chossenItem = products.find((item) => item.id === id)
 let productDiv = document.querySelector(".productsInCarts div")
 let qunti = document.querySelector(".qunitity")
 let numberOfItems = 0
-let addedToCarts = []
+// let addedToCarts = []
 // qunti.innerHTML = numberOfItems
+let addedToCarts = localStorage.getItem("productInCart") ? JSON.parse(localStorage.getItem("productInCart")) : []
+if(addedToCarts){
+    addedToCarts.map(item =>{
 
+        productDiv.innerHTML += `
+        <div class ="product-item">
+ <div class = "header">
+  <span> ${item.title}</span>
+ <span class = "totalPriceSpan">${item.price}</span>
+ 
+ </div>
+
+
+ <div class = "incressAndDecriessItems">
+ <button class="incressfd">+</button>
+ <button class = "Decriess">-</button>
+ 
+ </div>
+ 
+ 
+ </div>
+        `
+    })
+    qunti.innerHTML = addedToCarts.length
+}
 
 
 function addToCart(id){
@@ -250,10 +274,10 @@ function addToCart(id){
  
  </div>
     `
-    numberOfItems++
-    qunti.innerHTML = numberOfItems
-   
-      addedToCarts = [...addedToCarts , chossenItem]
+    // numberOfItems++
+    addedToCarts = [...addedToCarts , chossenItem]
+    qunti.innerHTML = addedToCarts.length
+    // notification.innerHTML = addedToCarts.length
   
     localStorage.setItem("productInCart",JSON.stringify(addedToCarts) )
   
